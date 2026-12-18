@@ -151,7 +151,7 @@ for m_idx, model_name in enumerate(Model_names):
 #
 # Hayward and Calaveras: the mean values (22 and 18) are based on the
 # time-independent values presented in Field, et al. (2015),
-(Figure 7). 
+#(Figure 7). 
 
 #The min and max
 # bounds (9-36 and 8-36) are based on the supplementary material of Field, et al. (2014)
